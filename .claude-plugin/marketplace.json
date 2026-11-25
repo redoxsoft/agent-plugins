@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "redoxsoft",
+  "description": "Redoxsoft plugins for AI coding agents, including SpecX.",
+  "owner": {
+    "name": "Redoxsoft",
+    "url": "https://redoxsoft.com"
+  },
+  "plugins": [
+    {
+      "name": "specx",
+      "source": "./plugins/specx",
+      "description": "Work with SpecX templates, specs, and pipelines from your AI assistant. Say /specx, or /specx setup to choose a workspace.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "homepage": "https://specx.redoxsoft.com"
+    }
+  ]
+}
