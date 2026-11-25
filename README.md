@@ -15,4 +15,4 @@ Sign in to Redoxsoft when your agent asks, then type /specx.
 
 ## Headless
 
-For CI and other agents that cannot sign in, create an API key on the [Agent connections](https://specx.redoxsoft.com/agent-connections) page.
+For CI and other agents that cannot sign in, create an API key on the [Agents (MCP & API keys)](https://specx.redoxsoft.com/settings/agents) page.
