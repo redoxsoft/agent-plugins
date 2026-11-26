@@ -1,6 +1,6 @@
 {
   "name": "specx",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Work with SpecX templates, specs, and pipelines from your AI assistant. Say /specx, or /specx setup to choose a workspace.",
   "author": {
     "name": "Redoxsoft",

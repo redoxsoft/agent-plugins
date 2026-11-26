@@ -9,9 +9,14 @@
   "plugins": [
     {
       "name": "specx",
+      "displayName": "SpecX",
       "source": "./plugins/specx",
       "description": "Work with SpecX templates, specs, and pipelines from your AI assistant. Say /specx, or /specx setup to choose a workspace.",
-      "version": "0.1.0",
+      "version": "0.1.1",
+      "author": {
+        "name": "Redoxsoft",
+        "url": "https://redoxsoft.com"
+      },
       "category": "productivity",
       "homepage": "https://specx.redoxsoft.com"
     }
