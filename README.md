@@ -2,7 +2,7 @@
 
 Redoxsoft plugins for AI coding agents, including SpecX.
 
-Version 0.1.1. Generated from the redoxsoft-mcp repo by `npm run package:build`; don't edit by hand.
+Version 0.1.2. Generated from the redoxsoft-mcp repo by `npm run package:build`; don't edit by hand.
 
 ## Install
 

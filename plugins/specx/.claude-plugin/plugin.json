@@ -2,7 +2,7 @@
   "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "specx",
   "displayName": "SpecX",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Work with SpecX templates, specs, and pipelines from your AI assistant. Say /specx, or /specx setup to choose a workspace.",
   "author": {
     "name": "Redoxsoft",
