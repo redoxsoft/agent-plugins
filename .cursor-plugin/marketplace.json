@@ -18,7 +18,9 @@
         "url": "https://redoxsoft.com"
       },
       "category": "productivity",
-      "homepage": "https://specx.redoxsoft.com"
+      "homepage": "https://specx.redoxsoft.com",
+      "license": "MIT",
+      "repository": "https://github.com/redoxsoft/agent-plugins"
     }
   ]
 }

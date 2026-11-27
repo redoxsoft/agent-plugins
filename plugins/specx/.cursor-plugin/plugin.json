@@ -6,5 +6,8 @@
     "name": "Redoxsoft",
     "url": "https://redoxsoft.com"
   },
-  "homepage": "https://specx.redoxsoft.com"
+  "homepage": "https://specx.redoxsoft.com",
+  "license": "MIT",
+  "repository": "https://github.com/redoxsoft/agent-plugins",
+  "logo": "./assets/specx-logo.svg"
 }

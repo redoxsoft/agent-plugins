@@ -7,10 +7,21 @@
     "url": "https://redoxsoft.com"
   },
   "homepage": "https://specx.redoxsoft.com",
+  "license": "MIT",
+  "repository": "https://github.com/redoxsoft/agent-plugins",
   "skills": "./skills/",
   "mcpServers": "./.codex-mcp.json",
   "interface": {
     "displayName": "SpecX",
-    "shortDescription": "Templates, specs, and pipelines"
+    "shortDescription": "Templates, specs & pipelines",
+    "longDescription": "SpecX keeps your team's specs, templates and pipelines in shared workspaces. With this plugin, your AI assistant can read and edit specs, create documents from your workspace templates, and run your pipelines step by step, in the same workspaces your team uses in the SpecX web app.",
+    "developerName": "Redoxsoft",
+    "category": "productivity",
+    "capabilities": [],
+    "websiteURL": "https://specx.redoxsoft.com",
+    "privacyPolicyURL": "https://specx.redoxsoft.com/privacy",
+    "termsOfServiceURL": "https://specx.redoxsoft.com/terms",
+    "logo": "./assets/specx-logo.svg",
+    "composerIcon": "./assets/specx-logo.svg"
   }
 }
